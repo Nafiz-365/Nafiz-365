@@ -82,7 +82,6 @@
 
 </div>
 
-
 ---
 
 <!-- Competitive Programming -->
@@ -173,8 +172,7 @@
     <img src="https://raw.githubusercontent.com/Nafiz-365/Nafiz-365/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake" />
   </picture>
 
-</div>
----
+## </div>
 
 <!-- Connect With Me -->
 <div align="center">
@@ -187,7 +185,7 @@
   <table>
     <tr>
       <!-- Social Media -->
-      <td width="50%" align="center" valign="middle">
+      <td width="50%" align="center">
         <a href="https://www.linkedin.com/in/nafiz-kamal-talha">
           <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
         </a>
@@ -205,7 +203,7 @@
         </a>
       </td>
       <!-- Profile Views & Globe -->
-      <td width="50%" align="center" valign="middle">
+      <td width="50%" align="center">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Nafiz-365&color=3B82F6&style=for-the-badge&label=PROFILE+VIEWS" />
           <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=Nafiz-365&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS" />
