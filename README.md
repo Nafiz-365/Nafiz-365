@@ -250,9 +250,9 @@
         </picture>
         <br />
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="Images/globe-dark.gif" />
-          <source media="(prefers-color-scheme: light)" srcset="Images/globe.gif" />
-          <img src="Images/globe.gif" height="80" alt="Globe" />
+          <source media="(prefers-color-scheme: dark)" srcset="./Images/globe-dark.gif" />
+          <source media="(prefers-color-scheme: light)" srcset="./Images/globe.gif" />
+          <img src="./Images/globe.gif" height="80" alt="Globe" />
         </picture>
       </td>
     </tr>
