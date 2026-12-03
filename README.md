@@ -57,66 +57,31 @@
   </h2>
 
   <!-- Programming Languages -->
-  <p>
-    <strong>Programming Languages</strong><br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,cpp,java,kotlin,python,js,ts&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=c,cpp,java,kotlin,python,js,ts&theme=light" />
-      <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,python,js,ts" alt="C, C++, Java, Kotlin, Python, JavaScript, TypeScript" />
-    </picture>
-  </p>
+  <p><strong>Programming Languages</strong></p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,kotlin,python,js,ts&theme=dark" alt="Programming Languages" />
 
   <!-- Web Technologies -->
-  <p>
-    <strong>Web Technologies</strong><br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css&theme=light" />
-      <img src="https://skillicons.dev/icons?i=html,css" alt="HTML5, CSS3" />
-    </picture>
-  </p>
+  <p><strong>Web Technologies</strong></p>
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web Technologies" />
 
   <!-- Frontend Development -->
-  <p>
-    <strong>Frontend Development</strong><br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=light" />
-      <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux" alt="React, Next.js, Tailwind CSS, Redux" />
-    </picture>
-  </p>
+  <p><strong>Frontend Development</strong></p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark" alt="Frontend Development" />
 
   <!-- Backend Development -->
-  <p>
-    <strong>Backend Development</strong><br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express&theme=light" />
-      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express.js" />
-    </picture>
-  </p>
+  <p><strong>Backend Development</strong></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend Development" />
 
   <!-- Databases -->
-  <p>
-    <strong>Databases</strong><br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=light" />
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite" alt="MongoDB, MySQL, PostgreSQL, SQLite" />
-    </picture>
-  </p>
+  <p><strong>Databases</strong></p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&theme=dark" alt="Databases" />
 
   <!-- DevOps & Tools -->
-  <p>
-    <strong>DevOps &amp; Tools</strong><br />
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel,linux,aws&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel,linux,aws&theme=light" />
-      <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel,linux,aws" alt="Docker, Git, GitHub, VS Code, Postman, Vercel, Linux, AWS" />
-    </picture>
-  </p>
+  <p><strong>DevOps &amp; Tools</strong></p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,postman,vercel,linux,aws&theme=dark" alt="DevOps and Tools" />
 
 </div>
+
 
 ---
 
@@ -209,7 +174,6 @@
   </picture>
 
 </div>
-
 ---
 
 <!-- Connect With Me -->
