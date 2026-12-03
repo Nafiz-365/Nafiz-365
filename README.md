@@ -187,10 +187,10 @@
       <!-- Social Media -->
       <td width="70%" align="center" valign="middle">
         <a href="https://www.linkedin.com/in/nafiz-kamal-talha">
-          <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
+          <img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" />
         </a>
         <a href="https://www.instagram.com/nafiz_365_captures/">
-          <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+          <img src="https://skillicons.dev/icons?i=instagram" width="48" alt="Instagram" />
         </a>
         <a href="https://www.youtube.com/@Nafiz-365">
           <img src="https://www.svgrepo.com/show/475700/youtube-color.svg" width="48" alt="YouTube" />
@@ -199,11 +199,11 @@
           <img src="https://www.svgrepo.com/show/452196/facebook-1.svg" width="48" alt="Facebook" />
         </a>
         <a href="mailto:nafizkamaltalha2494@gmail.com">
-          <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
+          <img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Gmail" />
         </a>
       </td>
       <!-- Profile Views & Globe -->
-      <td width="50%" align="center">
+      <td width="30%" align="center">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=Nafiz-365&color=3B82F6&style=for-the-badge&label=PROFILE+VIEWS" />
           <source media="(prefers-color-scheme: light)" srcset="https://komarev.com/ghpvc/?username=Nafiz-365&color=2563EB&style=for-the-badge&label=PROFILE+VIEWS" />
