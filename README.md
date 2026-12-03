@@ -185,7 +185,7 @@
   <table align="center" style="margin-left: auto; margin-right: auto;">
     <tr>
       <!-- Social Media -->
-      <td width="50%" align="center" valign="middle">
+      <td width="70%" align="center" valign="middle">
         <a href="https://www.linkedin.com/in/nafiz-kamal-talha">
           <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
         </a>
