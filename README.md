@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <!-- Welcome Banner -->
@@ -221,7 +220,7 @@
     Connect With Me
   </h2>
 
-  <table align="center" style="margin-left: auto; margin-right: auto;">
+  <table>
     <tr>
       <!-- Social Media -->
       <td width="50%" align="center" valign="middle">
