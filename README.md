@@ -182,10 +182,10 @@
     Connect With Me
   </h2>
 
-  <table>
+  <table align="center" style="margin-left: auto; margin-right: auto;">
     <tr>
       <!-- Social Media -->
-      <td width="50%" align="center">
+      <td width="50%" align="center" valign="middle">
         <a href="https://www.linkedin.com/in/nafiz-kamal-talha">
           <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
         </a>
